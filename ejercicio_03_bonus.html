@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Boton Magico BONUS - Con Contador</title>
+</head>
+<body>
+    <h1>El Boton Magico - Version Avanzada</h1>
+    <button onclick="cambiarMensaje()">Cambiar Mensaje</button>
+    <p id="mensaje"></p>
+    
+    <script>
+        let contador = 0;  // Variable para contar los clics
+        
+        function cambiarMensaje() {
+            contador++;  // Aumentar el contador
+            
+            // Cambiar el mensaje segun el numero de clics
+            if (contador == 1) {
+                document.getElementById("mensaje").innerHTML = 
+                    "Primera vez que presionas el boton!";
+            } else if (contador == 2) {
+                document.getElementById("mensaje").innerHTML = 
+                    "Segunda vez! Te esta gustando, verdad?";
+            } else if (contador == 3) {
+                document.getElementById("mensaje").innerHTML = 
+                    "Tercera vez! Eres persistente!";
+            } else {
+                document.getElementById("mensaje").innerHTML = 
+                    "Has presionado el boton " + contador + " veces!";
+            }
+        }
+    </script>
+    
+    <!-- BONUS: Este ejercicio muestra como usar variables y condicionales
+         Lo veremos mas a fondo en la proxima clase! -->
+</body>
+</html>

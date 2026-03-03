@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ejemplos de Errores Comunes</title>
+</head>
+<body>
+    <h1>Ejemplos de Errores y Soluciones</h1>
+    <p>Abre la consola (F12) para ver los errores y mensajes</p>
+    
+    <!-- ERROR 1: Etiqueta sin cerrar (descomenta para ver el error) -->
+    <!-- <p>Este parrafo no tiene cierre -->
+    
+    <!-- CORRECTO: -->
+    <p>Este parrafo si tiene cierre</p>
+    
+    
+    <button onclick="ejemploError1()">Error 1: Comillas</button>
+    <button onclick="ejemploError2()">Error 2: Mayusculas</button>
+    <button onclick="ejemploCorrecto()">Ejemplo Correcto</button>
+    
+    <p id="resultado"></p>
+    
+    <script>
+        // ERROR 1: Olvidar comillas (descomenta para ver el error)
+        function ejemploError1() {
+            // alert(Hola);  // Esto dara error!
+            alert("Si descomentamos la linea de arriba, habra un error");
+        }
+        
+        // ERROR 2: Mayusculas y minusculas incorrectas (descomenta para ver el error)
+        function ejemploError2() {
+            // document.getelementbyid("resultado").innerHTML = "Error!";  // Error!
+            console.log("getElementById debe escribirse exactamente asi (case-sensitive)");
+        }
+        
+        // CORRECTO
+        function ejemploCorrecto() {
+            document.getElementById("resultado").innerHTML = 
+                "Todo correcto! Las comillas y mayusculas estan bien.";
+            console.log("Funcion ejecutada correctamente!");
+        }
+        
+        console.log("=== CONSOLA DE EJEMPLOS ===");
+        console.log("Presiona los botones para ver ejemplos de errores");
+    </script>
+</body>
+</html>

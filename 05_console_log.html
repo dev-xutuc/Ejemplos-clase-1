@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Usando la Consola</title>
+</head>
+<body>
+    <h1>Mensajes en la Consola</h1>
+    <p>Presiona F12 y ve a la pestana "Console" para ver los mensajes.</p>
+    
+    <button onclick="enviarMensaje()">Enviar mensaje a consola</button>
+    
+    <script>
+        // Este mensaje se muestra al cargar la pagina
+        console.log("Pagina cargada correctamente!");
+        console.log("Hola desde JavaScript");
+        
+        function enviarMensaje() {
+            console.log("Boton presionado!");
+            console.log("Hora actual: " + new Date().toLocaleTimeString());
+        }
+    </script>
+</body>
+</html>

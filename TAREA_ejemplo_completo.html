@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Pagina Personal - Ejemplo Completo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .contenedor {
+            background-color: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #667eea;
+            text-align: center;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #764ba2;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+        .info-personal {
+            background-color: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+        .info-personal p {
+            margin: 10px 0;
+            font-size: 1.1em;
+        }
+        .botones {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 25px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+        #resultado {
+            background-color: #e9ecef;
+            padding: 20px;
+            border-radius: 10px;
+            min-height: 50px;
+            margin-top: 20px;
+            font-size: 1.1em;
+            text-align: center;
+        }
+        .emoji {
+            font-size: 2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <!-- SECCION 1: SOBRE MI -->
+        <h1>Carlos Rodriguez <span class="emoji">👨‍💻</span></h1>
+        
+        <h2>Sobre Mi</h2>
+        <div class="info-personal">
+            <p><strong>Edad:</strong> 24 años</p>
+            <p><strong>Ciudad:</strong> Ciudad de Guatemala</p>
+            <p><strong>Ocupacion:</strong> Estudiante de Ingenieria en Sistemas</p>
+            <p><strong>Hobbies:</strong> Programacion, videojuegos, futbol, lectura</p>
+            <p><strong>Meta:</strong> Convertirme en desarrollador web profesional</p>
+        </div>
+        
+        
+        <!-- SECCION 2: BOTONES INTERACTIVOS -->
+        <h2>Explora mis Botones Interactivos <span class="emoji">🎮</span></h2>
+        
+        <div class="botones">
+            <button onclick="mostrarSaludo()">Saludo Personalizado</button>
+            <button onclick="mostrarFecha()">Ver Fecha Actual</button>
+            <button onclick="mostrarHora()">Ver Hora</button>
+            <button onclick="cambiarColorFondo()">Cambiar Color</button>
+            <button onclick="mostrarMotivacion()">Frase Motivadora</button>
+            <button onclick="miniJuego()">Mini Juego</button>
+            <button onclick="limpiar()">Limpiar</button>
+        </div>
+        
+        <div id="resultado">
+            Presiona un boton para ver la magia! ✨
+        </div>
+    </div>
+    
+    
+    <script>
+        // Funcion 1: Saludo personalizado
+        function mostrarSaludo() {
+            document.getElementById("resultado").innerHTML = 
+                "Hola! Soy Carlos y estoy aprendiendo JavaScript. " +
+                "Me encanta la programacion y quiero crear cosas increibles! 🚀";
+        }
+        
+        // Funcion 2: Mostrar fecha actual
+        function mostrarFecha() {
+            let fecha = new Date();
+            let opciones = { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric' 
+            };
+            let fechaTexto = fecha.toLocaleDateString('es-GT', opciones);
+            
+            document.getElementById("resultado").innerHTML = 
+                "📅 Hoy es: " + fechaTexto;
+        }
+        
+        // Funcion 3: Mostrar hora actual
+        function mostrarHora() {
+            let fecha = new Date();
+            let hora = fecha.getHours();
+            let minutos = fecha.getMinutes();
+            let segundos = fecha.getSeconds();
+            
+            if (minutos < 10) minutos = "0" + minutos;
+            if (segundos < 10) segundos = "0" + segundos;
+            
+            let saludo = "";
+            if (hora < 12) {
+                saludo = "Buenos dias!";
+            } else if (hora < 18) {
+                saludo = "Buenas tardes!";
+            } else {
+                saludo = "Buenas noches!";
+            }
+            
+            document.getElementById("resultado").innerHTML = 
+                "⏰ " + saludo + " Son las " + hora + ":" + minutos + ":" + segundos;
+        }
+        
+        // Funcion 4: Cambiar color de fondo
+        function cambiarColorFondo() {
+            let colores = [
+                "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+                "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
+                "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
+                "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
+                "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
+                "linear-gradient(135deg, #30cfd0 0%, #330867 100%)"
+            ];
+            
+            let colorAleatorio = colores[Math.floor(Math.random() * colores.length)];
+            document.body.style.background = colorAleatorio;
+            
+            document.getElementById("resultado").innerHTML = 
+                "Color de fondo cambiado! 🎨 Presiona de nuevo para otro color.";
+        }
+        
+        // Funcion 5: Mostrar frase motivadora
+        function mostrarMotivacion() {
+            let frases = [
+                "El codigo es poesia en logica. 💻",
+                "Cada linea de codigo te acerca a tus suenos. ✨",
+                "Los errores son oportunidades de aprendizaje. 🚀",
+                "La programacion es el superpoder del siglo XXI. 💪",
+                "Nunca dejes de aprender, nunca dejes de crecer. 🌱"
+            ];
+            
+            let fraseAleatoria = frases[Math.floor(Math.random() * frases.length)];
+            document.getElementById("resultado").innerHTML = 
+                "💡 " + fraseAleatoria;
+        }
+        
+        // Funcion 6: Mini juego de adivinanza
+        function miniJuego() {
+            let numeroSecreto = Math.floor(Math.random() * 10) + 1;
+            let intento = prompt("🎲 Adivina un numero del 1 al 10:");
+            
+            if (intento == numeroSecreto) {
+                document.getElementById("resultado").innerHTML = 
+                    "🎉 FELICIDADES! Adivinaste el numero " + numeroSecreto + "!";
+            } else {
+                document.getElementById("resultado").innerHTML = 
+                    "❌ No acertaste. El numero era " + numeroSecreto + 
+                    ". Tu dijiste " + intento + ". Intenta de nuevo!";
+            }
+        }
+        
+        // Funcion 7: Limpiar
+        function limpiar() {
+            document.getElementById("resultado").innerHTML = 
+                "Presiona un boton para ver la magia! ✨";
+            document.body.style.background = 
+                "linear-gradient(135deg, #667eea 0%, #764ba2 100%)";
+        }
+        
+        // Mensajes en consola
+        console.log("=================================");
+        console.log("  MI PAGINA PERSONAL");
+        console.log("  Desarrollada por: Carlos Rodriguez");
+        console.log("  Fecha: " + new Date().toLocaleDateString());
+        console.log("=================================");
+        console.log("Esta pagina fue creada como tarea de JavaScript");
+        console.log("Academia Fibonacci - Semana 1");
+    </script>
+</body>
+</html>

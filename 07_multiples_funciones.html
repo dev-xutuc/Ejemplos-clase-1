@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiples Funciones</title>
+</head>
+<body>
+    <h1>Pagina con Varias Funciones</h1>
+    
+    <button onclick="mostrarFecha()">Ver Fecha</button>
+    <button onclick="mostrarHora()">Ver Hora</button>
+    <button onclick="saludar()">Saludar</button>
+    <button onclick="limpiar()">Limpiar</button>
+    
+    <p id="resultado" style="font-size: 20px; color: blue; margin-top: 20px;"></p>
+    
+    <script>
+        function mostrarFecha() {
+            let fecha = new Date();
+            let fechaTexto = fecha.toLocaleDateString('es-GT', {
+                weekday: 'long',
+                year: 'numeric',
+                month: 'long',
+                day: 'numeric'
+            });
+            document.getElementById("resultado").innerHTML = "Hoy es: " + fechaTexto;
+        }
+        
+        function mostrarHora() {
+            let fecha = new Date();
+            let hora = fecha.getHours();
+            let minutos = fecha.getMinutes();
+            let segundos = fecha.getSeconds();
+            
+            if (minutos < 10) minutos = "0" + minutos;
+            if (segundos < 10) segundos = "0" + segundos;
+            
+            document.getElementById("resultado").innerHTML = 
+                "Hora actual: " + hora + ":" + minutos + ":" + segundos;
+        }
+        
+        function saludar() {
+            document.getElementById("resultado").innerHTML = 
+                "Hola! Bienvenido a JavaScript! 🎉";
+        }
+        
+        function limpiar() {
+            document.getElementById("resultado").innerHTML = "";
+        }
+    </script>
+</body>
+</html>

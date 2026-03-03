@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indice de Ejemplos - Clase 1 JavaScript</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 50px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #667eea;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .subtitulo {
+            text-align: center;
+            color: #666;
+            margin-bottom: 40px;
+            font-size: 1.2em;
+        }
+        .seccion {
+            margin-bottom: 40px;
+        }
+        .seccion h2 {
+            color: #764ba2;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+            border-left: 4px solid #667eea;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.3);
+        }
+        .card h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        .card p {
+            color: #666;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+        .card a {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: opacity 0.3s;
+        }
+        .card a:hover {
+            opacity: 0.8;
+        }
+        .importante {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 30px 0;
+        }
+        .importante h3 {
+            color: #856404;
+            margin-bottom: 10px;
+        }
+        .importante ul {
+            margin-left: 20px;
+            color: #856404;
+        }
+        .importante ul li {
+            margin: 8px 0;
+        }
+        .emoji {
+            font-size: 1.2em;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e9ecef;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1><span class="emoji">📚</span> Índice de Ejemplos</h1>
+        <p class="subtitulo">Curso Completo de JavaScript - Semana 1, Clase 1<br>Academia Fibonacci</p>
+        
+        <div class="importante">
+            <h3><span class="emoji">💡</span> Instrucciones de Uso</h3>
+            <ul>
+                <li>Haz clic en "Abrir Ejemplo" para ver cada archivo</li>
+                <li>Estudia los ejemplos EN ORDEN (01, 02, 03...)</li>
+                <li>Abre la consola (F12) en cada ejemplo</li>
+                <li>Lee los comentarios en el código fuente</li>
+                <li>Intenta modificar los ejemplos y experimenta</li>
+            </ul>
+        </div>
+        
+        <!-- SECCION 1: EJEMPLOS BASICOS -->
+        <div class="seccion">
+            <h2><span class="emoji">🎯</span> Ejemplos Básicos (Progresión)</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>01. Hola Mundo</h3>
+                    <p>Tu primera página HTML básica. El clásico "Hola Mundo" que todo programador debe escribir.</p>
+                    <a href="01_hola_mundo.html" target="_blank">Abrir Ejemplo →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>02. Primera Alerta</h3>
+                    <p>Tu primer código JavaScript usando alert(). Ventana emergente con mensaje.</p>
+                    <a href="02_primera_alerta.html" target="_blank">Abrir Ejemplo →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>03. Modificar Contenido</h3>
+                    <p>Usar JavaScript para cambiar el contenido HTML con getElementById() e innerHTML.</p>
+                    <a href="03_modificar_contenido.html" target="_blank">Abrir Ejemplo →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>04. Botón Simple</h3>
+                    <p>Crear un botón interactivo que ejecuta una función cuando se presiona.</p>
+                    <a href="04_boton_simple.html" target="_blank">Abrir Ejemplo →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>05. Console.log()</h3>
+                    <p>Aprender a usar la consola del navegador para mostrar mensajes y depurar código.</p>
+                    <a href="05_console_log.html" target="_blank">Abrir Ejemplo →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>06. Cambiar Estilos</h3>
+                    <p>Modificar CSS dinámicamente con JavaScript. Cambiar colores, tamaños, etc.</p>
+                    <a href="06_cambiar_estilos.html" target="_blank">Abrir Ejemplo →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>07. Múltiples Funciones</h3>
+                    <p>Página con varias funciones: fecha, hora, saludar. Ejemplo más completo.</p>
+                    <a href="07_multiples_funciones.html" target="_blank">Abrir Ejemplo →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>08. Proyecto Bienvenida ⭐</h3>
+                    <p><strong>PROYECTO COMPLETO</strong>. Integra TODO lo aprendido. Estudia este con detalle!</p>
+                    <a href="08_proyecto_bienvenida.html" target="_blank">Abrir Ejemplo →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>09. Errores Comunes</h3>
+                    <p>Ejemplos de errores típicos y cómo solucionarlos. Muy útil para debugging.</p>
+                    <a href="09_errores_comunes.html" target="_blank">Abrir Ejemplo →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SECCION 2: EJERCICIOS -->
+        <div class="seccion">
+            <h2><span class="emoji">✏️</span> Ejercicios Prácticos</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Ejercicio 1: Presentación</h3>
+                    <p>Crea una página con tu información personal. Incluye solución.</p>
+                    <a href="ejercicio_01_presentacion.html" target="_blank">Plantilla →</a>
+                    <a href="ejercicio_01_solucion.html" target="_blank" style="margin-left: 10px; background: #28a745;">Solución →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>Ejercicio 2: Alerta</h3>
+                    <p>Agrega una alerta personalizada a tu página. Usa alert().</p>
+                    <a href="ejercicio_02_alerta.html" target="_blank">Plantilla →</a>
+                    <a href="ejercicio_02_solucion.html" target="_blank" style="margin-left: 10px; background: #28a745;">Solución →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>Ejercicio 3: Botón Mágico</h3>
+                    <p>Crea un botón que cambie un mensaje. Funciones e interactividad.</p>
+                    <a href="ejercicio_03_boton.html" target="_blank">Plantilla →</a>
+                    <a href="ejercicio_03_solucion.html" target="_blank" style="margin-left: 10px; background: #28a745;">Solución →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>BONUS: Contador de Clics</h3>
+                    <p>Ejercicio avanzado con variables y condicionales. Desafío extra!</p>
+                    <a href="ejercicio_03_bonus.html" target="_blank">Ver Bonus →</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- SECCION 3: TAREA -->
+        <div class="seccion">
+            <h2><span class="emoji">📝</span> Tarea de la Semana</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>Plantilla de Tarea</h3>
+                    <p><strong>USA ESTA PLANTILLA</strong> para hacer tu tarea. Ya tiene la estructura básica.</p>
+                    <a href="TAREA_plantilla.html" target="_blank">Abrir Plantilla →</a>
+                </div>
+                
+                <div class="card">
+                    <h3>Ejemplo Completo (Referencia)</h3>
+                    <p>Ejemplo de tarea terminada. <strong>SOLO PARA CONSULTA</strong> si te atoras.</p>
+                    <a href="TAREA_ejemplo_completo.html" target="_blank" style="background: #ffc107; color: #333;">Ver Ejemplo →</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="importante" style="background-color: #d4edda; border-left-color: #28a745;">
+            <h3><span class="emoji">🚀</span> Consejos para Aprender Mejor</h3>
+            <ul style="color: #155724;">
+                <li><strong>NO copies y pegues</strong> - Escribe TODO el código tú mismo</li>
+                <li><strong>Experimenta</strong> - Cambia valores, rompe cosas, repáralas</li>
+                <li><strong>Usa la consola</strong> - Presiona F12 en CADA ejemplo</li>
+                <li><strong>Lee los comentarios</strong> - Hay explicaciones en el código</li>
+                <li><strong>Practica diario</strong> - Aunque sean 15 minutos</li>
+            </ul>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Academia Fibonacci</strong></p>
+            <p>Curso Completo de JavaScript</p>
+            <p>Guatemala, 2024</p>
+            <p style="margin-top: 10px;">
+                <span class="emoji">📧</span> ¿Dudas? Pregunta en el grupo de WhatsApp
+            </p>
+        </div>
+    </div>
+    
+    <script>
+        console.log("=================================");
+        console.log("  INDICE DE EJEMPLOS - CLASE 1");
+        console.log("  Academia Fibonacci");
+        console.log("=================================");
+        console.log("Total de ejemplos: 9");
+        console.log("Total de ejercicios: 4");
+        console.log("Tarea: 1");
+        console.log("¡Mucho éxito en tu aprendizaje!");
+    </script>
+</body>
+</html>
